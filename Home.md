@@ -12,10 +12,4 @@ Movies can have an embedded YouTube trailer. The site automatically transforms n
 
 All official movie genres from IMDb (Internet Movie Database) are available.
 
-Admin users have a special tool within the app to promote the other, normal users to the admin status.
-
-The website uses cookies to remember user-account login information.
-
-Passwords are encrypted with a one-way hashing method.
-
-Most of the SQL-queries, including all of which edit tables, are handled via Prepared Statements.
+Admin users have a special tool within the app to give the normal users the admin status.
