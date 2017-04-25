@@ -1,4 +1,4 @@
-SMDB - Sam's Movie Database - is a project that was created by Sampsa Kares for a PHP course in Laurea University of Applied Sciences.
+SMDB - Sam's Movie Database - is a web application created by Sampsa Kares for a PHP course in Laurea University of Applied Sciences.
 
 The idea of the application is to let people find movies by genre.
 Users are required to create an account on the website. With those accounts, they can also add movies to the database.
